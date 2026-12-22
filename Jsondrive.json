@@ -1,14 +1,14 @@
 {
     
-   "our_ads1_activation":"true",
+   "our_ads1_activation":"false",
     "our_ads1_image_url":"https://raw.githubusercontent.com/teamidjuo/EscapeBarryWater/refs/heads/main/spongeAds.png",
     "our_ads1_link_url":"https://play.google.com/store/apps/details?id=com.GamesEmpire.ScarySponge.GrannyEscape",
 
-    "our_ads2_activation":"true",
+    "our_ads2_activation":"false",
     "our_ads2_image_url":"https://raw.githubusercontent.com/teamidjuo/EscapeBarryWater/refs/heads/main/spongeAds.png",
     "our_ads2_link_url":"https://play.google.com/store/apps/details?id=com.GamesEmpire.ScarySponge.GrannyEscape",
 
-    "our_ads3_activation":"true",
+    "our_ads3_activation":"false",
     "our_ads3_image_url":"https://raw.githubusercontent.com/teamidjuo/EscapeBarryWater/refs/heads/main/spongeAds.png",
     "our_ads3_link_url":"https://play.google.com/store/apps/details?id=com.GamesEmpire.ScarySponge.GrannyEscape",
 
@@ -36,11 +36,11 @@
     "max_percentage": "70",
     "admob_percentage": "30",
     
-    "applovin_activation": "true",
+    "applovin_activation": "false",
     "unity_activation": "false",
     "admob_activation": "false",
-    "applovin_percentage": "100",
-    "unity_percentage": "0",
-    "admob_percentage_non_mediation": "0"
+    "applovin_percentage": "30",
+    "unity_percentage": "40",
+    "admob_percentage_non_mediation": "30"
 
 }
